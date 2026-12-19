@@ -2,6 +2,8 @@
 
 Backend and automation developer in Cairo, Egypt. I build NestJS APIs on PostgreSQL and connect business tools with n8n and AI agents. I'm open to remote junior backend or automation roles, and to freelance automation projects.
 
+Portfolio: [ahmed-3isa.pages.dev](https://ahmed-3isa.pages.dev)
+
 ## Selected work
 
 Sorted from strongest to lightest.
