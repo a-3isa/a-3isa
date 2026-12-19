@@ -7,7 +7,7 @@ Backend and automation developer in Cairo, Egypt. I build NestJS APIs on Postgre
 Sorted from strongest to lightest.
 
 1. **[school-system](https://github.com/a-3isa/school-system)**: attendance and parent platform for schools: NestJS and Prisma API, Next.js staff dashboard, a parent mobile app, and ESP32 readers that take attendance from BLE bands.
-2. **[Buildozer](https://github.com/a-3isa/WizeSite)**: offline-first construction operations app with a Fastify, PostgreSQL and PowerSync backend, and AI that turns voice notes and pasted receipts into expenses.
+2. **[Buildozer](https://github.com/a-3isa/buildozer)**: offline-first construction operations app with a Fastify, PostgreSQL and PowerSync backend, and AI that turns voice notes and pasted receipts into expenses.
 3. **[ecommerce_store](https://github.com/a-3isa/ecommerce_store)**: NestJS shop API with JWT roles, a product catalogue whose attributes are data, coupons, Stripe Checkout with a signed webhook, and order emails sent through RabbitMQ.
 4. **[hostel-bookings-bot](https://github.com/a-3isa/hostel-bookings-bot)**: Telegram bot that staff use in Arabic to run a hostel's bookings and expenses, with Google Sheets as its store.
 5. **[ai-regulation-debate-platform](https://github.com/a-3isa/ai-regulation-debate-platform)**: four AI personas debate a topic live, with analytics updating after every round. Dockerised services and a live demo.
